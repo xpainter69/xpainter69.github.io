@@ -1,1 +1,8 @@
-
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.xpainter69.twa",
+    "sha256_cert_fingerprints": ["25:DF:79:F4:2F:16:4A:82:74:9A:2B:9B:7D:36:F8:70:1D:30:26:6F:A7:5B:2C:E0:FA:8F:2B:32:7E:07:67:95"]
+  }
+}]
